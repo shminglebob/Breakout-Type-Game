@@ -1,0 +1,7 @@
+﻿  Main.cpp
+C:\Users\jeric\Documents\GitHub\Breakout Type Game\packages\SFPhysics.2.3.2\build\native\include\SFPhysics\BoundsCollisionResult.h(8,9): warning C4099: 'sfp::BoundsCollisionResult': type name first seen using 'class' now seen using 'struct'
+  (compiling source file 'Main.cpp')
+      C:\Users\jeric\Documents\GitHub\Breakout Type Game\packages\SFPhysics.2.3.2\build\native\include\SFPhysics\BoundsCollisionResult.h(8,9):
+      see declaration of 'sfp::BoundsCollisionResult'
+  
+  Breakout Type Game.vcxproj -> C:\Users\jeric\Documents\GitHub\Breakout Type Game\x64\Debug\Breakout Type Game.exe
